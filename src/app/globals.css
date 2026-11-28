@@ -1697,3 +1697,48 @@ html.seen .pre {
   text-transform: uppercase;
   cursor: pointer
 }
+
+/* ---- page transition ---- */
+.pt {
+  position: fixed;
+  inset: 0;
+  z-index: 350;
+  display: none
+}
+
+.pt-cols {
+  position: absolute;
+  inset: 0;
+  display: flex
+}
+
+.pt-col {
+  flex: 1 0 20%;
+  margin-right: -1px;
+  background: var(--blue);
+  will-change: transform
+}
+
+.pt-col:nth-child(even) {
+  background: color-mix(in srgb, var(--blue) 72%, #000)
+}
+
+.pt-title {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none
+}
+
+.pt-mask {
+  overflow: hidden;
+  padding: .06em .1em
+}
+
+.pt-mask span {
+  display: block;
+  font: 900 clamp(4rem, 16vw, 15rem)/.9 var(--f-display);
+  text-transform: uppercase;
+  color: #fff
+}

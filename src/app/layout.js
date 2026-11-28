@@ -5,6 +5,7 @@ import Cursor from "@/components/Cursor";
 import "./globals.css";
 import Preloader from "@/components/Preloader";
 import ShaderBackground from "@/components/ShaderBackground";
+import PageTransition from "@/components/PageTransition";
 
 const display = Big_Shoulders({ subsets: ["latin"], variable: "--f-display" });
 const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--f-body" });
@@ -29,6 +30,7 @@ export default function RootLayout({ children }) {
       <body>
         {/* <ShaderBackground /> */}
         <Preloader />
+        <PageTransition />
         <SmoothScroll>
           <Cursor />
           <Header />
